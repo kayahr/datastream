@@ -51,7 +51,7 @@
         "@types/node": "26.6.11",
         "base64-js": "1.5.1",
         "tmp-promise": "3.0.3",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
     },
     "dependencies": {
         "@kayahr/text-encoding": "^2.2.2"
